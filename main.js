@@ -152,9 +152,37 @@ function updateProduct() {
 	if (badge) {
 		badge.textContent = `Size: ${config.size}`;
 	}
+
+	// Update image size
+	const img = document.querySelector('#productViewer img');
+	if (img) {
+		const sizeMap = { Small: '55%', Medium: '75%', Large: '92%' };
+		img.style.width = sizeMap[config.size] || '75%';
+		img.style.height = sizeMap[config.size] || '75%';
+	}
+
+	// Update viewer background color
+	const viewer = document.getElementById('productViewer');
+	if (viewer) {
+		const colorBtn = document.querySelector(
+			`[data-group="color"][data-value="${config.color}"]`,
+		);
+		const bgColor = colorBtn ? colorBtn.dataset.color : null;
+		if (bgColor) {
+			viewer.style.background = bgColor;
+			// Adjust badge contrast for light backgrounds
+			const badge = document.getElementById('sizeBadge');
+			if (badge) {
+				badge.style.background = 'rgba(20,33,61,0.12)';
+				badge.style.color = '#14213d';
+			}
+		}
+	}
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+	updateProduct();
+
 	document.querySelectorAll('[data-scroll-to]').forEach(el => {
 		el.addEventListener('click', () => {
 			const target = document.getElementById(el.dataset.scrollTo);
