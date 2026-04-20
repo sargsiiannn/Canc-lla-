@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Cancélla</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com" />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link
+		href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&display=swap"
+		rel="stylesheet" />
+	<link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+	<!-- ─── NAVBAR ─── -->
+	<nav>
+		<a href="#" class="nav-logo">
+			<div class="nav-logo-mark">
+				<img src="./images/logo.avif" alt="Cancélla Logo">
+			</div>
+		</a>
+		<div class="nav-links">
+			<a href="#problem">The Challenge</a>
+			<a href="#solution">Solution</a>
+			<a href="#customize">Customize</a>
+			<button class="btn-primary" type="button" data-scroll-to="customize">Create Your Cancélla</button>
+		</div>
+		<button class="nav-toggle" type="button" aria-controls="mobile-drawer" aria-expanded="false" aria-label="Open menu"
+			data-nav-toggle>
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+	</nav>
+	<div class="nav-backdrop" data-nav-close></div>
+	<div class="nav-drawer" id="mobile-drawer" aria-hidden="true">
+		<div class="nav-drawer-header">
+			<span>Menu</span>
+			<button class="nav-drawer-close" type="button" aria-label="Close menu" data-nav-close>×</button>
+		</div>
+		<div class="nav-drawer-links">
+			<a href="#problem" data-nav-close>The Challenge</a>
+			<a href="#solution" data-nav-close>Solution</a>
+			<a href="#customize" data-nav-close>Customize</a>
+			<button class="btn-primary nav-drawer-cta" type="button" data-scroll-to="customize">Create Your Cancélla</button>
+		</div>
+	</div>
+
+	<!-- ─── HERO ─── -->
+	<section id="hero">
+		<div class="hero-content">
+			<h1>Sleep Peacefully in the Heart of the City</h1>
+			<p>Cancélla reduces urban noise at the window using intelligent noise-reduction technology, while providing a soft
+				ambient night light.</p>
+			<button class="btn-primary" type="button" data-scroll-to="customize">
+				Create Your Cancélla <span class="arrow">→</span>
+			</button>
+		</div>
+		<div class="hero-image-wrap">
+			<img src="./images/1.avif" alt="Hero image" />
+		</div>
+	</section>
+
+	<!-- ─── CHALLENGE ─── -->
+	<section id="problem">
+		<div class="section-header reveal reveal--up">
+			<h2>The Challenge of Urban Living</h2>
+			<p>City life comes with constant noise that affects sleep, stress levels, and quality of life—especially for
+				families with children.</p>
+		</div>
+		<div class="challenge-grid">
+			<div class="challenge-card reveal reveal--up reveal--d1">
+				<div class="icon-circle">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+						<path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+						<path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+					</svg>
+				</div>
+				<h3>Urban Noise</h3>
+				<p>Traffic, construction, city hum—constant background noise that never stops.</p>
+			</div>
+			<div class="challenge-card reveal reveal--up reveal--d2">
+				<div class="icon-circle">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+					</svg>
+				</div>
+				<h3>Poor Sleep</h3>
+				<p>Disrupted sleep cycles and difficulty falling asleep affect your health and energy.</p>
+			</div>
+			<div class="challenge-card reveal reveal--up reveal--d3">
+				<div class="icon-circle">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<path
+							d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+					</svg>
+				</div>
+				<h3>Family Stress</h3>
+				<p>Children struggle to sleep, and parents worry about their well-being in noisy environments.</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── FALL SHORT ─── -->
+	<section id="fall-short">
+		<div class="section-header reveal reveal--up">
+			<h2>Why Existing Solutions Fall Short</h2>
+			<p>Traditional approaches to urban noise come with significant drawbacks</p>
+		</div>
+		<div class="shortfall-grid">
+			<div class="shortfall-card reveal reveal--up reveal--d1">
+				<div class="shortfall-x">✕</div>
+				<div class="shortfall-icon-wrap">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+						<line x1="9" y1="3" x2="9" y2="21" />
+					</svg>
+				</div>
+				<h3>Soundproof Windows</h3>
+				<p>Expensive &amp; require renovation</p>
+			</div>
+			<div class="shortfall-card reveal reveal--up reveal--d2">
+				<div class="shortfall-x">✕</div>
+				<div class="shortfall-icon-wrap">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+						<path
+							d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+					</svg>
+				</div>
+				<h3>Earplugs</h3>
+				<p>Uncomfortable &amp; unsafe for children</p>
+			</div>
+			<div class="shortfall-card reveal reveal--up reveal--d3">
+				<div class="shortfall-x">✕</div>
+				<div class="shortfall-icon-wrap">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<circle cx="12" cy="12" r="2" />
+						<path
+							d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14" />
+					</svg>
+				</div>
+				<h3>White-Noise Machines</h3>
+				<p>Add sound instead of reducing it</p>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── INSIGHT ─── -->
+	<section id="insight">
+		<h2 class="reveal reveal--up">Our Insight</h2>
+		<blockquote class="reveal reveal--up reveal--d1">Noise should be reduced where it enters the room—at the window.
+		</blockquote>
+	</section>
+
+	<!-- ─── SOLUTION ─── -->
+	<section id="solution">
+		<div class="section-header reveal reveal--up">
+			<h2>The Solution: Cancélla</h2>
+			<p>A smart, window-integrated device that combines noise reduction with gentle ambient lighting</p>
+		</div>
+		<div class="solution-grid">
+			<div class="solution-image reveal reveal--left">
+				<img src="./images/2.avif" alt="Product">
+			</div>
+			<div class="reveal reveal--right">
+				<div class="checklist">
+					<div class="check-item">
+						<div class="check-dot">✓</div> Compact, vertical, window-mounted device
+					</div>
+					<div class="check-item">
+						<div class="check-dot">✓</div> No renovation required—plug and play
+					</div>
+					<div class="check-item">
+						<div class="check-dot">✓</div> Designed for homes and children
+					</div>
+					<div class="check-item">
+						<div class="check-dot">✓</div> One device per window
+					</div>
+					<div class="check-item">
+						<div class="check-dot">✓</div> Safe and easy to install
+					</div>
+				</div>
+				<div class="badge-row">
+					<div class="badge">
+						<div class="badge-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+								stroke-linejoin="round">
+								<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+							</svg>
+						</div>
+						<div class="badge-text">
+							<p>Plug &amp; Play</p>
+							<p>Easy Setup</p>
+						</div>
+					</div>
+					<div class="badge">
+						<div class="badge-icon">
+							<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+								stroke-linejoin="round">
+								<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+								<polyline points="9 22 9 12 15 12 15 22" />
+							</svg>
+						</div>
+						<div class="badge-text">
+							<p>Family Safe</p>
+							<p>Child Friendly</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── HOW IT WORKS ─── -->
+	<section id="how-it-works">
+		<div class="section-header reveal reveal--up">
+			<h2>How It Works</h2>
+			<p>Simple, safe, and effective noise reduction at the source</p>
+		</div>
+		<div class="steps-grid">
+			<div class="step-card reveal reveal--up reveal--d1">
+				<div class="step-number">01</div>
+				<div class="step-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<circle cx="12" cy="12" r="2" />
+						<path
+							d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14" />
+					</svg>
+				</div>
+				<h3>Noise Enters</h3>
+				<p>Urban noise passes through the window into your space</p>
+				<div class="step-arrow">→</div>
+			</div>
+			<div class="step-card reveal reveal--up reveal--d2">
+				<div class="step-number">02</div>
+				<div class="step-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+					</svg>
+				</div>
+				<h3>Cancélla Reduces</h3>
+				<p>Hybrid noise control senses and reduces continuous low-frequency noise</p>
+				<div class="step-arrow">→</div>
+			</div>
+			<div class="step-card reveal reveal--up reveal--d3">
+				<div class="step-number">03</div>
+				<div class="step-icon">
+					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<path
+							d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+					</svg>
+				</div>
+				<h3>Room Feels Calmer</h3>
+				<p>Enjoy a quieter, more peaceful environment with soft ambient lighting</p>
+			</div>
+		</div>
+		<div class="safety-note reveal reveal--up reveal--d4">
+			<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+				stroke-linejoin="round">
+				<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+			</svg>
+			<p><strong>Safe &amp; Smart:</strong> Cancélla reduces background noise but does not block important sounds like
+				alarms or sirens.</p>
+		</div>
+	</section>
+
+	<!-- ─── CUSTOMIZE ─── -->
+	<section id="customize">
+		<div class="section-header reveal reveal--up">
+			<h2>Create Your Cancélla</h2>
+			<p>Customize every detail to match your home's style and your family's needs</p>
+		</div>
+		<div class="customize-grid">
+			<div class="product-viewer reveal reveal--left" id="productViewer">
+				<div class="size-badge" id="sizeBadge">Size: Medium</div>
+				<img src="./images/2.avif" alt="Product">
+			</div>
+
+			<div class="configurator reveal reveal--right">
+				<!-- Window Size -->
+				<div class="config-group">
+					<h3>Window Size</h3>
+					<div class="option-row" id="sizeGroup">
+						<button class="option-btn" data-group="size" data-value="Small" onclick="selectOption(this,'size')">
+							<p>Small</p>
+							<p>Up to 60cm</p>
+						</button>
+						<button class="option-btn active" data-group="size" data-value="Medium" onclick="selectOption(this,'size')">
+							<p>Medium</p>
+							<p>60-100cm</p>
+						</button>
+						<button class="option-btn" data-group="size" data-value="Large" onclick="selectOption(this,'size')">
+							<p>Large</p>
+							<p>100-150cm</p>
+						</button>
+					</div>
+				</div>
+
+				<!-- Body Color -->
+				<div class="config-group">
+					<h3>Body Color</h3>
+					<div class="option-row" id="colorGroup">
+						<button class="option-btn color-btn active" data-group="color" data-value="White" data-color="#f2f4f7"
+							onclick="selectOption(this,'color')">
+							<div class="color-dot" style="background:#e8ecf0;border:1px solid #d0d5de;"></div>
+							<p>White</p>
+						</button>
+						<button class="option-btn color-btn" data-group="color" data-value="Beige" data-color="#f5efe6"
+							onclick="selectOption(this,'color')">
+							<div class="color-dot" style="background:#f0e6d2;border:1px solid #e0cdb8;"></div>
+							<p>Beige</p>
+						</button>
+						<button class="option-btn color-btn" data-group="color" data-value="Light Gray" data-color="#d8dde6"
+							onclick="selectOption(this,'color')">
+							<div class="color-dot" style="background:#c8ced8;border:1px solid #b8bec8;"></div>
+							<p>Light Gray</p>
+						</button>
+						<button class="option-btn color-btn" data-group="color" data-value="Pastel Blue" data-color="#c8dff0"
+							onclick="selectOption(this,'color')">
+							<div class="color-dot" style="background:#b0d0e8;border:1px solid #90b8d8;"></div>
+							<p>Pastel Blue</p>
+						</button>
+					</div>
+				</div>
+
+				<!-- Night Light Tone -->
+				<div class="config-group">
+					<h3>Night Light Tone</h3>
+					<div class="option-row" id="lightGroup">
+						<button class="option-btn light-btn active" data-group="light" data-value="Warm"
+							data-glow="rgba(245,180,80,0.5)" onclick="selectOption(this,'light')">
+							<div class="light-swatch" style="background:radial-gradient(circle,#f5b450,#e8902a);"></div>
+							<div>
+								<p>Warm</p>
+								<p>Cozy amber glow</p>
+							</div>
+						</button>
+						<button class="option-btn light-btn" data-group="light" data-value="Neutral"
+							data-glow="rgba(220,230,240,0.5)" onclick="selectOption(this,'light')">
+							<div class="light-swatch" style="background:radial-gradient(circle,#e8eef8,#c8d4e8);"></div>
+							<div>
+								<p>Neutral</p>
+								<p>Soft white light</p>
+							</div>
+						</button>
+						<button class="option-btn light-btn" data-group="light" data-value="Cool" data-glow="rgba(80,160,240,0.4)"
+							onclick="selectOption(this,'light')">
+							<div class="light-swatch" style="background:radial-gradient(circle,#80c8f8,#3090d8);"></div>
+							<div>
+								<p>Cool</p>
+								<p>Calming blue tone</p>
+							</div>
+						</button>
+						<button class="option-btn light-btn" data-group="light" data-value="Off" data-glow="transparent"
+							onclick="selectOption(this,'light')">
+							<div class="light-swatch" style="background:#2a2a2a;border:1px solid #555;"></div>
+							<div>
+								<p>Off</p>
+								<p>Light disabled</p>
+							</div>
+						</button>
+					</div>
+				</div>
+
+				<!-- Surface Finish -->
+				<div class="config-group">
+					<h3>Surface Finish</h3>
+					<div class="option-row" id="finishGroup">
+						<button class="option-btn active" data-group="finish" data-value="Matte"
+							onclick="selectOption(this,'finish')">
+							<p>Matte</p>
+						</button>
+						<button class="option-btn" data-group="finish" data-value="Soft Gloss"
+							onclick="selectOption(this,'finish')">
+							<p>Soft Gloss</p>
+						</button>
+					</div>
+				</div>
+
+				<button class="preorder-btn">Pre-Order Your Custom Cancélla</button>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── FOR CHILDREN & HOMES ─── -->
+	<section id="children">
+		<div class="section-header reveal reveal--up">
+			<h2>Designed for Children &amp; Homes</h2>
+			<p>Every detail crafted with your family's comfort, safety, and well-being in mind</p>
+		</div>
+		<div class="children-grid">
+			<div class="children-image reveal reveal--left">
+				<img src="./images/3.avif"
+					alt="A girl sleeping peacefully with Cancélla installed on the window, soft light glowing" />
+			</div>
+			<div class="feature-cards">
+				<div class="feature-card reveal reveal--right reveal--d1">
+					<div class="feature-card-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+							stroke-linejoin="round">
+							<path
+								d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+						</svg>
+					</div>
+					<div>
+						<h4>Safe for Children</h4>
+						<p>Gentle noise reduction and soft lighting designed with kids in mind</p>
+					</div>
+				</div>
+				<div class="feature-card reveal reveal--right reveal--d2">
+					<div class="feature-card-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+							stroke-linejoin="round">
+							<line x1="12" y1="2" x2="12" y2="6" />
+							<line x1="12" y1="18" x2="12" y2="22" />
+							<line x1="4.93" y1="4.93" x2="7.76" y2="7.76" />
+							<line x1="16.24" y1="16.24" x2="19.07" y2="19.07" />
+							<line x1="2" y1="12" x2="6" y2="12" />
+							<line x1="18" y1="12" x2="22" y2="12" />
+							<line x1="4.93" y1="19.07" x2="7.76" y2="16.24" />
+							<line x1="16.24" y1="7.76" x2="19.07" y2="4.93" />
+						</svg>
+					</div>
+					<div>
+						<h4>Soft Ambient Lighting</h4>
+						<p>Calming night light helps children feel secure and fall asleep easier</p>
+					</div>
+				</div>
+				<div class="feature-card reveal reveal--right reveal--d3">
+					<div class="feature-card-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+							stroke-linejoin="round">
+							<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+						</svg>
+					</div>
+					<div>
+						<h4>Reduces Noise Without Isolation</h4>
+						<p>Creates a quieter space while keeping important sounds audible</p>
+					</div>
+				</div>
+				<div class="feature-card reveal reveal--right reveal--d4">
+					<div class="feature-card-icon">
+						<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+							stroke-linejoin="round">
+							<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+							<polyline points="9 22 9 12 15 12 15 22" />
+						</svg>
+					</div>
+					<div>
+						<h4>Perfect for Any Bedroom</h4>
+						<p>Complements your home décor with elegant, customizable design</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── MARKET ─── -->
+	<section id="market">
+		<div class="section-header reveal reveal--up">
+			<h2>Market Opportunity</h2>
+			<p>A growing need for smart urban living solutions</p>
+		</div>
+		<div class="market-circles">
+			<div class="circle-wrap">
+				<div class="circle-outer">
+					<div class="circle-mid">
+						<div class="circle-inner">
+							<span class="circle-label">SOM</span>
+							<span class="circle-value">$1.2–1.8M</span>
+							<span class="circle-sub">Armenia Launch</span>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="market-stats">
+			<div class="reveal reveal--up reveal--d1">
+				<div class="market-stat-value">55%</div>
+				<div class="market-stat-label">of urban families report noise-related sleep issues</div>
+			</div>
+			<div class="reveal reveal--up reveal--d2">
+				<div class="market-stat-value">68%</div>
+				<div class="market-stat-label">would pay for a non-invasive noise reduction solution</div>
+			</div>
+			<div class="reveal reveal--up reveal--d3">
+				<div class="market-stat-value">2.1B</div>
+				<div class="market-stat-label">people live in high-density urban areas globally</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── DARK STATS ─── -->
+	<section id="dark-stats">
+		<div class="cta-block reveal reveal--up">
+			<h2>Ready for Quiet Nights?</h2>
+			<p>Be the first to know when Cancélla launches in your area</p>
+			<button class="btn-amber">Get Early Access</button>
+		</div>
+		<hr class="stats-divider" />
+		<div class="stat-row">
+			<div class="stat-item">
+				<div class="stat-value" data-target="2026">2026</div>
+				<div class="stat-desc">Launch Year</div>
+			</div>
+			<div class="stat-item">
+				<div class="stat-value" data-target="100%">100%</div>
+				<div class="stat-desc">Customizable</div>
+			</div>
+			<div class="stat-item">
+				<div class="stat-value" data-target="0">0</div>
+				<div class="stat-desc">Renovation Needed</div>
+			</div>
+			<div class="stat-item">
+				<div class="stat-value" data-target="∞">∞</div>
+				<div class="stat-desc">Peaceful Nights</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- ─── FOOTER ─── -->
+	<footer>
+		<div class="footer-grid">
+			<div class="footer-brand reveal reveal--up">
+				<svg viewBox="0 0 100 36" fill="none" xmlns="http://www.w3.org/2000/svg" style="height:36px;">
+					<text x="0" y="22" font-family="DM Serif Display, serif" font-size="18" fill="#14213d">cancélla</text>
+					<text x="2" y="32" font-family="DM Sans, sans-serif" font-size="7" fill="#4a9bc7" letter-spacing="1.5">QUIET
+						NIGHTS</text>
+				</svg>
+				<p>Transforming urban living with innovative noise control and ambient lighting solutions. Your magic wand for
+					<span class="link-text">peaceful nights.</span>
+				</p>
+			</div>
+			<div class="footer-col reveal reveal--up reveal--d1">
+				<h4>Product</h4>
+				<a href="#">Features</a>
+				<a href="#customize">Customize</a>
+				<a href="#">Specifications</a>
+				<a href="#">Installation</a>
+			</div>
+			<div class="footer-col reveal reveal--up reveal--d2">
+				<h4>Company</h4>
+				<a href="#">About Us</a>
+				<a href="#">Contact</a>
+				<a href="#">Support</a>
+				<a href="#">Privacy Policy</a>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>© 2026 Cancélla. All rights reserved.</p>
+			<div class="footer-legal">
+				<a href="#">Terms</a>
+				<a href="#">Privacy</a>
+				<a href="#">Cookies</a>
+			</div>
+		</div>
+	</footer>
+	<script src="main.js"></script>
+</body>
+
+</html>
